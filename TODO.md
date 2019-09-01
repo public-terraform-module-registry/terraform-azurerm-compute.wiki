@@ -1,5 +1,5 @@
-* Support password authentication
+* ~Support password authentication~
 * Support static private IP address
-* Support additional data disk
+* Support more than one data disk
 * Support automount
 * Support provision script
