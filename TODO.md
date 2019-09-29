@@ -1,6 +1,6 @@
 * ~Support password authentication~ →Should we use no-password sudoers image when using password authentication? →[Closed]Found that initial user need sudo pass when do sudo even custom image
 * Support static private IP address
-* ~Support more than one data disk= → [passed] divide the function into a different module "terraform-azurerm-manageddisk"
+* ~Support more than one data disk~ → [passed] divide the function into a different module "terraform-azurerm-manageddisk"
 * ~[Linux]Support automount~　→[Conditionally passed] with disable_password_authentication=true →　[passed]using VM extention(custom script) and put a mount.sh on git.
 * ~[Windows]Support automount"~ →　[passed]using VM extention(custom script) and put a mount.ps1 on git.
 * Support provision script
