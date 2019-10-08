@@ -6,3 +6,4 @@
 * Support provision script
 * ~Should it windows vm be de divided?"~ →no need
 * ~Support Custom image~→https://www.terraform.io/docs/providers/azurerm/d/image.html　Note that the custom image Should be placed on the resource group of target subscription
+* Support 0.12
